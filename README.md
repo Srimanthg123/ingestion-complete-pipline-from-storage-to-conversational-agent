@@ -73,4 +73,4 @@ Ensure you evaluate your solution against the below criteria:
 
 3. **Citation Display**: Verify that citations are properly extracted from the response context and displayed with source document information.
 
-4. **Answer Quality**: Test with multiple HR policy questions and ensure all answers are grounded in the uploaded documents with accurate citations.
+
