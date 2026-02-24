@@ -1,14 +1,3 @@
-## Project Context
-
-BrightWave Technologies, a rapidly growing company with 800+ employees across 5 cities, is facing an operational challenge. The HR department spends a large portion of its time answering repetitive employee queries regarding company policies such as leave rules, work-from-home (WFH) policies, medical insurance benefits, travel reimbursement, and attendance guidelines.
-
-Employees currently search through lengthy PDF policy documents, which leads to frustration and delays. The company wants to automate this process using AI.
-
-In this practice, you will build a **cloud-based HR Policy Assistant** using Azure AI Foundry. This assistant will use RAG (Retrieval-Augmented Generation) to answer employee questions with accurate citations from HR policy documents, ensuring all answers are grounded in the uploaded documents with no hallucination.
-
-By the end, your application will be able to answer HR policy questions with source citations, demonstrating how to build an enterprise-grade RAG chatbot using Azure Blob Storage, Azure OpenAI, Azure AI Search, and Azure AI Studio.
-
----
 
 ## Problem Statement
 
@@ -63,14 +52,5 @@ Build a Python application that queries the Azure OpenAI RAG chatbot using the "
 
 ---
 
-## Evaluation Criteria
-
-Ensure you evaluate your solution against the below criteria:
-
-1. **Environment Configuration**: Ensure all environment variables are correctly loaded and the Azure OpenAI client is properly initialized.
-
-2. **RAG Integration**: Make sure the `extra_body` parameter with `data_sources` is correctly configured to connect to Azure AI Search.
-
-3. **Citation Display**: Verify that citations are properly extracted from the response context and displayed with source document information.
 
 
